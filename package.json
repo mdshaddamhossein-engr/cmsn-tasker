@@ -1,0 +1,11 @@
+{
+  "name": "cmsn-tasker-workspace",
+  "private": true,
+  "scripts": {
+    "dev:api": "cross-env GOTOOLCHAIN=go1.26.11 go -C backend run ./cmd/api",
+    "build:api": "cross-env GOTOOLCHAIN=go1.26.11 go -C backend build ./cmd/api"
+  },
+  "devDependencies": {
+    "cross-env": "7.0.3"
+  }
+}
