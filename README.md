@@ -24,23 +24,48 @@ npm run dev
 
 Open http://localhost:3000. Dependencies are pinned and `frontend/package-lock.json` is committed.
 
-## Start the API
+## Start PostgreSQL, apply migrations, and create the first Super Admin
 
-From the repository root:
+Start the local PostgreSQL 18.7 container:
 
-```bash
-npm run dev:api
-```
-
-API health check: http://localhost:8080/health
-
-## Start PostgreSQL (optional for the current health-only API)
-
-```bash
+```powershell
 docker compose up -d postgres
 ```
 
-Local development credentials are in `docker-compose.yml` and are for local use only. Set `DATABASE_URL` from `backend/.env.example`, then apply the initial schema with `cd backend` and `go run ./cmd/migrate up`. The API health endpoint is not database-dependent yet.
+Set the local database connection and apply migrations from the backend folder:
+
+```powershell
+$env:DATABASE_URL = "postgres://cmsn_tasker:local_dev_only@localhost:5433/cmsn_tasker?sslmode=disable"
+cd backend
+go run ./cmd/migrate up
+go run ./cmd/seed-site-content
+```
+
+Set the first admin account details in the current PowerShell session, then create the account. Use a unique local password with at least 12 characters; the seeder stores only its bcrypt hash.
+
+```powershell
+$env:SUPERADMIN_EMAIL = "admin@cmsntasker.com"
+$env:SUPERADMIN_NAME = "CMSN Super Admin"
+$env:SUPERADMIN_PASSWORD = "use-a-unique-local-password"
+go run ./cmd/seed-admin
+```
+
+The seeder does not replace a password or grant the Super Admin role to an existing non-admin account.
+
+## Start the API
+
+Return to the repository root in the same PowerShell session, then start the API:
+
+```bash
+cd ..
+npm run dev:api
+```
+
+API health check: http://localhost:8080/health. The API needs PostgreSQL and the migrations to be available before it starts.
+
+The Super Admin login is at http://localhost:3000/login. After creating the admin account and starting the API, sign in there to open the PostgreSQL-backed dashboard at `/admin`. The dashboard session is held in an HttpOnly cookie and is validated by the Go API. Use the Site content menu to edit the homepage draft and publish it; the public landing page loads the published version from the API.
+
+Local development credentials are in `docker-compose.yml` and are for local use only. Never use them outside local development.
 
 ## MVP UI currently represented
 
