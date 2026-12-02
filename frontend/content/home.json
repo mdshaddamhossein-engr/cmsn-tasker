@@ -1,0 +1,72 @@
+{
+  "seo": { "title": "CMSN Tasker | Get local tasks done or find work", "description": "Post a local task, compare Quotes, or explore work across Australia with CMSN Tasker." },
+  "brand": { "main": "cmsn", "suffix": "tasker" },
+  "navigation": [
+    { "label": "How it works", "href": "#how" },
+    { "label": "Categories", "href": "#categories" },
+    { "label": "Browse tasks", "href": "#tasks" },
+    { "label": "Trust & safety", "href": "#safety" }
+  ],
+  "hero": {
+    "eyebrow": "LOCAL HELP, MADE EASIER", "headlineStart": "Your to-do list.", "headlineEmphasis": "Someone else’s", "headlineEnd": "forte.",
+    "body": "From a quick delivery to a weekend garden tidy, find a local Tasker for the jobs on your list. Post what you need, compare Quotes and choose the right fit.",
+    "searchPlaceholder": "What do you need a hand with?", "exploreLabel": "Explore tasks", "trustBold": "Clear task details.", "trustText": "A better start for everyone.",
+    "taskCardTitle": "Weekend sorted", "taskCardSubtitle": "One task at a time", "taskerCardTitle": "Meet your Tasker", "taskerCardSubtitle": "Skills and reviews in view", "artLineOne": "Local hands.", "artLineTwo": "More free time."
+  },
+  "categories": {
+    "kicker": "A GOOD PLACE TO START", "seeAll": "See popular tasks",
+    "items": [
+      { "name": "Home & garden", "icon": "⌂", "description": "Gardening, lawn care and outdoor help" },
+      { "name": "Furniture assembly", "icon": "⚒", "description": "Build, mount and arrange" },
+      { "name": "Moving", "icon": "▰", "description": "Packing, lifting and local moves" },
+      { "name": "Cleaning", "icon": "✳", "description": "Home and end-of-lease cleaning" },
+      { "name": "Handyman", "icon": "⌁", "description": "Repairs and everyday fixes" },
+      { "name": "Delivery", "icon": "➜", "description": "Pickups, drop-offs and errands" }
+    ]
+  },
+  "tasksSection": {
+    "kicker": "YOUR NEIGHBOURHOOD, IN MOTION", "title": "Tasks worth a look.", "intro": "A few examples of what people can get done with a helping hand.", "browseLabel": "Browse tasks", "exampleLabel": "Example task", "budgetLabel": "Indicative budget",
+    "items": [
+      { "title": "Help move a sofa and boxes", "area": "Surry Hills, NSW", "time": "Tomorrow, 10:00 am", "budget": "$120–$180", "tag": "Moving" },
+      { "title": "Assemble a flat-pack wardrobe", "area": "Richmond, VIC", "time": "Saturday, flexible", "budget": "$80–$130", "tag": "Assembly" },
+      { "title": "Garden tidy-up before inspection", "area": "New Farm, QLD", "time": "This week", "budget": "$150–$220", "tag": "Garden" }
+    ]
+  },
+  "how": {
+    "kicker": "SIMPLE FROM THE START", "title": "How CMSN Tasker works.", "intro": "A clear path from the first detail to the finished task.",
+    "steps": [
+      { "title": "Describe the task", "description": "Share what needs doing, where and when. Add a budget and details so Taskers understand the job." },
+      { "title": "Compare your options", "description": "Review Quotes, profiles, skills and feedback to understand who may be a good fit." },
+      { "title": "Get it done", "description": "Agree the scope, keep task updates together and confirm when the work is complete." }
+    ],
+    "footnote": "Task assignment, fees and payment terms will be shown clearly before you commit."
+  },
+  "audiences": {
+    "customer": { "kicker": "FOR CUSTOMERS", "titleLineOne": "Make room for", "titleLineTwo": "the rest of life.", "body": "Post a task with the details that matter. Compare Quotes and find help that fits your schedule and budget.", "button": "Post a task" },
+    "tasker": { "kicker": "FOR TASKERS", "titleLineOne": "Put your skills", "titleLineTwo": "to good use.", "body": "Find work that suits your skills, service area and availability. Build your profile and grow through great work.", "button": "Explore Tasker work" }
+  },
+  "safety": {
+    "kicker": "BUILT AROUND CLARITY", "title": "Confidence at every step.", "body": "Good work starts with clear expectations. CMSN Tasker is designed to help people make informed choices and keep important task details together.", "linkLabel": "Read common questions",
+    "points": [
+      { "title": "Know who you’re considering", "description": "Review a Tasker’s profile, skills, verification status and feedback before deciding." },
+      { "title": "See task and Quote details", "description": "Keep scope, budget, timing and proposed work visible as you compare options." },
+      { "title": "Understand the next step", "description": "Fee, payment, cancellation and completion terms should be clear before you proceed." }
+    ]
+  },
+  "faq": {
+    "kicker": "GOOD TO KNOW", "title": "Common questions.",
+    "items": [
+      { "question": "What kinds of tasks can I post?", "answer": "Everyday local services such as cleaning, moving, delivery, garden care, furniture assembly and handyman work. Available categories may vary." },
+      { "question": "How do I choose a Tasker?", "answer": "Compare the Quote, task approach, relevant skills, profile information and feedback, then choose what suits your task." },
+      { "question": "Are fees shown before I commit?", "answer": "Tasker Quote fees, customer charges and payment terms should be disclosed before the related action. Check the fee schedule and task terms before proceeding." }
+    ]
+  },
+  "callToAction": { "kicker": "YOUR TIME IS YOURS", "titleLineOne": "Get the little things", "titleLineTwo": "off your list.", "body": "Start with a clear task. Find the help that fits.", "button": "Explore tasks" },
+  "footer": {
+    "description": "Local help, made easier.", "market": "An Australian task marketplace.", "discoverHeading": "Discover", "communityHeading": "For the community", "informationHeading": "Help & information",
+    "discoverLinks": [{ "label": "How it works", "href": "#how" }, { "label": "Popular categories", "href": "#categories" }, { "label": "Browse tasks", "href": "#tasks" }],
+    "communityLinks": [{ "label": "Post a task", "href": "#get-started" }, { "label": "Become a Tasker", "href": "#tasker" }, { "label": "Trust & safety", "href": "#safety" }],
+    "informationLinks": [{ "label": "FAQs", "href": "#faq" }, { "label": "Fees & pricing", "href": "#faq" }],
+    "legal": "© 2026 CMSN Tasker. All rights reserved.", "tagline": "Designed for local tasks across Australia.", "legalLinksLabel": "Terms & Privacy"
+  }
+}
