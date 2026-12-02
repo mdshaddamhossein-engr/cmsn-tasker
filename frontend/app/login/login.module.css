@@ -1,0 +1,25 @@
+.page { min-height: 100vh; padding: 34px 7vw; display: flex; flex-direction: column; align-items: center; background: radial-gradient(ellipse at 50% 38%, #f0f5e7 0, #fafbf7 52%); color: #162b27; }
+.brand { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; font-family: Manrope, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: -1px; }
+.brandMark { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 9px 9px 9px 3px; background: #c6f36b; font-family: Georgia, serif; font-size: 21px; font-style: italic; }
+.brandLight { margin-left: -6px; color: #65716c; font-weight: 500; }
+.card { width: min(100%, 440px); margin: auto 0 18px; padding: 42px; border: 1px solid #e7ebe4; border-radius: 16px; background: rgba(255,255,255,.94); box-shadow: 0 24px 80px #1d332414; }
+.eyebrow { color: #6c7b72; font-size: 10px; font-weight: 800; letter-spacing: 1.6px; }
+.card h1 { margin: 13px 0 8px; font: 600 34px/1.15 Manrope, sans-serif; letter-spacing: -1.8px; }
+.intro { margin: 0; color: #748079; font-size: 13px; line-height: 1.6; }
+.form { display: grid; gap: 9px; margin-top: 28px; }
+.form label { margin-top: 7px; color: #34433c; font-size: 12px; font-weight: 700; }
+.form input { width: 100%; min-height: 47px; padding: 0 13px; border: 1px solid #dfe5dc; border-radius: 8px; outline: none; background: #fff; color: #162b27; font: inherit; font-size: 13px; }
+.form input:focus { border-color: #90ae6f; box-shadow: 0 0 0 3px #c6f36b40; }
+.passwordField { position: relative; }
+.passwordField input { padding-right: 48px; }
+.passwordToggle { position: absolute; top: 50%; right: 7px; width: 36px; height: 36px; display: grid; place-items: center; transform: translateY(-50%); border: 0; border-radius: 6px; background: transparent; color: #758279; cursor: pointer; }
+.passwordToggle:hover, .passwordToggle:focus-visible { background: #f1f5eb; color: #365331; outline: none; }
+.passwordToggle svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.submit { min-height: 49px; margin-top: 13px; padding: 0 16px; display: flex; justify-content: space-between; align-items: center; border: 0; border-radius: 8px; background: #162b27; color: white; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.submit:disabled { cursor: wait; opacity: .72; }
+.error { margin: 5px 0 0; color: #a13232; font-size: 12px; line-height: 1.5; }
+.secure { display: flex; justify-content: center; align-items: center; gap: 8px; margin: 21px 0 0; color: #78847c; font-size: 11px; }
+.secure span { color: #779752; font-size: 9px; }
+.back { margin: 0 auto auto; color: #728078; font-size: 12px; }
+.back a:hover { color: #43632f; }
+@media (max-width: 520px) { .page { padding: 25px 6vw; } .card { padding: 31px 24px; } }
