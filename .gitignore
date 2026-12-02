@@ -1,5 +1,12 @@
 node_modules
 .next
+.next-*
 .env*
+.local-go-cache/
+.local-go-tmp/
+.local-postgres/
+frontend/.next-live/
+frontend/.local-next-start.ps1
+frontend/AGENTS.md
 # Go build output
 /api.exe
