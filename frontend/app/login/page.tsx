@@ -39,9 +39,6 @@ export default function LoginPage() {
 
   return (
     <main className={styles.page}>
-      <a className={styles.brand} href="/" aria-label="CMSN Tasker home">
-        <span className={styles.brandMark}>c</span> cmsn<span className={styles.brandLight}>tasker</span>
-      </a>
       <section className={styles.card} aria-labelledby="login-title">
         <div className={styles.eyebrow}>ADMINISTRATION</div>
         <h1 id="login-title">Welcome back.</h1>

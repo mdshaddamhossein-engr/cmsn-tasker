@@ -2,7 +2,7 @@
   "name": "cmsn-tasker-workspace",
   "private": true,
   "scripts": {
-    "dev:api": "cross-env GOTOOLCHAIN=go1.26.11 go -C backend run ./cmd/api",
+    "dev:api": "cross-env GOTOOLCHAIN=go1.26.11 DATABASE_URL=postgres://cmsn_tasker:local_dev_only@localhost:5434/cmsn_tasker?sslmode=disable go -C backend run ./cmd/api",
     "build:api": "cross-env GOTOOLCHAIN=go1.26.11 go -C backend build ./cmd/api"
   },
   "devDependencies": {

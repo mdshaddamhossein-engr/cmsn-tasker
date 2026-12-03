@@ -1,17 +1,12 @@
 import BackToTopButton from "./BackToTopButton";
 import { getPublishedHomeContent } from "../lib/home-content";
+import { categorySlug } from "../lib/categories";
 
 export default async function HomePage() {
   const content = await getPublishedHomeContent();
-  const { hero, categories, tasksSection, how, audiences, safety, faq, callToAction, footer, brand } = content;
+  const { hero, categories, tasksSection, how, audiences, safety, faq, callToAction } = content;
   return <main>
-    <header className="topbar" id="top">
-      <a className="brand" href="#top" aria-label={`${brand.main} ${brand.suffix} home`}><span className="brand-mark">c</span> {brand.main}<span className="brand-light">{brand.suffix}</span></a>
-      <nav aria-label="Main navigation">{content.navigation.map((item) => <a href={item.href} key={item.href}>{item.label}</a>)}</nav>
-      <div className="nav-actions"><a className="login" href="/login">Log in</a><a className="button button-dark small" href="#tasker">{audiences.tasker.button} <span>↗</span></a></div>
-    </header>
-
-    <section className="hero" aria-labelledby="hero-title">
+<section className="hero" aria-labelledby="hero-title">
       <div className="hero-copy">
         <div className="eyebrow"><span className="pulse"/> {hero.eyebrow}</div>
         <h1 id="hero-title">{hero.headlineStart}<br/><em>{hero.headlineEmphasis}</em> {hero.headlineEnd}</h1>
@@ -22,7 +17,7 @@ export default async function HomePage() {
       <div className="hero-art" aria-label="Illustration of a task being matched with a local helper" role="img"><div className="sun"/><div className="art-card card-one"><span className="card-icon">✦</span><div><b>{hero.taskCardTitle}</b><small>{hero.taskCardSubtitle}</small></div><span className="check">✓</span></div><div className="art-card card-two"><div className="mini-avatar">J</div><div><b>{hero.taskerCardTitle}</b><small>{hero.taskerCardSubtitle}</small></div></div><div className="art-note">{hero.artLineOne}<br/><i>{hero.artLineTwo}</i></div><div className="art-orbit orbit-a"/><div className="art-orbit orbit-b"/><div className="plant">✳</div></div>
     </section>
 
-    <section className="category-wrap" id="categories"><div className="section-kicker">{categories.kicker}</div><div className="category-row">{categories.items.map((item) => <a className="category" href="#tasks" key={item.name}><span className="cat-icon" aria-hidden="true">{item.icon}</span><span className="category-copy"><b>{item.name}</b><small>{item.description}</small></span><span className="arrow" aria-hidden="true">↗</span></a>)}</div><a href="#tasks" className="text-link category-all">{categories.seeAll} <span>→</span></a></section>
+    <section className="category-wrap" id="categories"><div className="section-kicker">{categories.kicker}</div><div className="category-row">{categories.items.map((item) => <a className="category" href={`/categories/${categorySlug(item.name)}`} key={item.name}><span className="cat-icon" aria-hidden="true">{item.icon}</span><span className="category-copy"><b>{item.name}</b><small>{item.description}</small></span><span className="arrow" aria-hidden="true">↗</span></a>)}</div><a href="/categories" className="text-link category-all">{categories.seeAll} <span>→</span></a></section>
 
     <section className="tasks" id="tasks"><div className="section-heading"><div><div className="section-kicker">{tasksSection.kicker}</div><h2>{tasksSection.title}</h2><p className="section-intro">{tasksSection.intro}</p></div><a href="#get-started" className="text-link">{tasksSection.browseLabel} <span>→</span></a></div><div className="task-grid">{tasksSection.items.map((task) => <article className="task-card" key={task.title}><div className="task-top"><span className="tag">{task.tag}</span><span className="task-label">{tasksSection.exampleLabel}</span></div><h3>{task.title}</h3><div className="task-meta"><span>⌖ {task.area}</span><span>◷ {task.time}</span></div><div className="task-bottom"><span>{tasksSection.budgetLabel} <b>{task.budget}</b></span><a href="#get-started" aria-label={`Learn about ${task.title}`}>↗</a></div></article>)}</div></section>
 
@@ -35,8 +30,6 @@ export default async function HomePage() {
     <section className="faq" id="faq"><div><div className="section-kicker">{faq.kicker}</div><h2>{faq.title}</h2></div><div className="faq-list">{faq.items.map((item) => <details key={item.question}><summary>{item.question}</summary><p>{item.answer}</p></details>)}</div></section>
 
     <section className="cta"><div><div className="section-kicker">{callToAction.kicker}</div><h2>{callToAction.titleLineOne}<br/>{callToAction.titleLineTwo}</h2><p>{callToAction.body}</p></div><a className="button button-dark" href="#tasks">{callToAction.button} <span>→</span></a></section>
-
-    <footer className="site-footer"><div className="footer-main"><div className="footer-brand"><a className="brand" href="#top"><span className="brand-mark">c</span> {brand.main}<span className="brand-light">{brand.suffix}</span></a><p>{footer.description}<br/>{footer.market}</p></div><div className="footer-column"><h3>{footer.discoverHeading}</h3>{footer.discoverLinks.map((link) => <a href={link.href} key={link.label}>{link.label}</a>)}</div><div className="footer-column"><h3>{footer.communityHeading}</h3>{footer.communityLinks.map((link) => <a href={link.href} key={link.label}>{link.label}</a>)}</div><div className="footer-column"><h3>{footer.informationHeading}</h3>{footer.informationLinks.map((link) => <a href={link.href} key={link.label}>{link.label}</a>)}<span className="footer-coming-soon">{footer.legalLinksLabel}</span></div></div><div className="footer-bottom" id="footer-legal"><span>{footer.legal}</span><span>{footer.tagline}</span></div></footer>
-    <BackToTopButton />
+<BackToTopButton />
   </main>;
 }
