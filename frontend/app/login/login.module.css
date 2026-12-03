@@ -1,7 +1,4 @@
-.page { min-height: 100vh; padding: 34px 7vw; display: flex; flex-direction: column; align-items: center; background: radial-gradient(ellipse at 50% 38%, #f0f5e7 0, #fafbf7 52%); color: #162b27; }
-.brand { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; font-family: Manrope, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: -1px; }
-.brandMark { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 9px 9px 9px 3px; background: #c6f36b; font-family: Georgia, serif; font-size: 21px; font-style: italic; }
-.brandLight { margin-left: -6px; color: #65716c; font-weight: 500; }
+.page { min-height: calc(100vh - 78px); padding: 34px 7vw; display: flex; flex-direction: column; align-items: center; background: radial-gradient(ellipse at 50% 38%, #f0f5e7 0, #fafbf7 52%); color: #162b27; }
 .card { width: min(100%, 440px); margin: auto 0 18px; padding: 42px; border: 1px solid #e7ebe4; border-radius: 16px; background: rgba(255,255,255,.94); box-shadow: 0 24px 80px #1d332414; }
 .eyebrow { color: #6c7b72; font-size: 10px; font-weight: 800; letter-spacing: 1.6px; }
 .card h1 { margin: 13px 0 8px; font: 600 34px/1.15 Manrope, sans-serif; letter-spacing: -1.8px; }
